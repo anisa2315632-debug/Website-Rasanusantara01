@@ -1,0 +1,144 @@
+body {
+			font-family:'Poppins', Arial, sans-serif;
+			background-color: #DEB887;
+			border: none! important;
+			margin: 20px;
+			padding: 20px;
+			border-radius: 20px;
+}
+		h1 { color: ##8B4513; border-bottom: none;}
+		h2 { color: #8B4513; border-bottom: 2px solid #8B4513;
+			padding-bottom: 10px; }
+		h3 { color: #fff; border-bottom: none;}
+		div { color: #000000; font-size: 30px; line-height: 1.6; }		
+		p { color: #000000; font-size: 16px; line-height: 1.6; }
+		a { color: #B8860B; font-size: 16px; line-height: 1.6; }
+		
+	.paragraf{
+		color: white;
+		font-size: 20px;
+	}
+	h1,.menu-title {
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 1px;
+	font-size: 50px;
+	}
+	*{
+		text-decoration: none;
+	}
+	.navbar{
+		background: white; font-family: calibri; padding-right: 15px;  padding-left:15px;
+	}
+	.navdiv{
+		display: flex; align-items: center; justify-content: space-between;
+	}
+	.logo a{
+		font-size: 35px; font-weight: 600; color; black
+	}
+	li{
+		list-style: none; display: inline-block;
+	}
+	li a{
+		color: black; font-size: 18px; font-weight: bold; margin-right: 25px;
+	}
+.btn-modern {
+  background-color: #B8860B;
+  color: #ffffff;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+.btn-modern:hover {
+  background-color: #0056b3;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px); 
+}
+.btn-modern:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+* {
+  box-sizing: border-box;
+}
+body.laman-kontak {
+  margin: 0;
+  background: #8b4513;
+  font-family: Arial, sans-serif;
+}
+.laman-kontak .container {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+.laman-kontak h1 {
+  margin: 0 0 8px;
+  text-align: center;
+  color: #fff;
+}
+.laman-kontak .intro {
+  margin: 0 0 24px;
+  text-align: center;
+  color: #f5e6d3;
+  line-height: 1.6;
+}
+.laman-kontak .kartu {
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px;
+}
+.laman-kontak label {
+  display: block;
+  margin: 14px 0 6px;
+  font-weight: bold;
+  color: #800000;
+}
+.laman-kontak label:first-child {
+  margin-top: 0;
+}
+.laman-kontak input,
+.laman-kontak textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 15px;
+}
+.laman-kontak input:focus,
+.laman-kontak textarea:focus {
+  outline: none;
+  border-color: #8b4513;
+}
+
+.laman-kontak textarea {
+  resize: vertical;
+}
+.laman-kontak button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #800000;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+.laman-kontak button:hover {
+  background: #5c0000;
+}
+.laman-kontak .info {
+  margin-top: 24px;
+  text-align: center;
+  color: #f5e6d3;
+  line-height: 1.8;
+}
+.laman-kontak .info p {
+  margin: 0;
+}
+

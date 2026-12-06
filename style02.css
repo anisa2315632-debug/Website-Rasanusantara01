@@ -1,0 +1,119 @@
+body {
+			font-family:'Poppins', Arial, sans-serif;
+			background-color: #8B4513;
+			border: none! important;
+			margin: 20px;
+			padding: 20px;
+			border-radius: 20px;
+}
+		h1 { color: #FAFAD2; border-bottom: none;}
+		h2 { color: #FFFACD; border-bottom: 2px solid #8B4513;
+			padding-bottom: 10px; }
+		h3 { color: #8B4513; border-bottom: none;}
+		h4 { color: #800000; border-bottom: none; }
+		div { color: #000000; font-size: 30px; line-height: 1.6; }		
+		p { color: #000000; font-size: 16px; line-height: 1.6; }
+		a { color: #B8860B; font-size: 16px; line-height: 1.6; }
+		
+	.paragraf{
+		color: white;
+		font-size: 20px;
+	}
+	h1,.menu-title {
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 1px;
+	font-size: 50px;
+	}
+	*{
+		text-decoration: none;
+	}
+	.navbar{
+		background: white; font-family: calibri; padding-right: 15px;  padding-left:15px;
+	}
+	.navdiv{
+		display: flex; align-items: center; justify-content: space-between;
+	}
+	.logo a{
+		font-size: 35px; font-weight: 600; color; black
+	}
+	li{
+		list-style: none; display: inline-block;
+	}
+	li a{
+		color: black; font-size: 18px; font-weight: bold; margin-right: 25px;
+	}
+
+article {
+	background-color:#FAFAD2;
+	border: 1px solid #ddd;
+	padding: 16px;
+	margin-bottom: 20px;
+	border-radius: 8px;
+	flex: 2;
+}
+.kuliner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.kartu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.card {
+  background: #FAFAD2;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.18);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover; 
+  display: block;
+}
+
+.card-isi {
+  padding: 10px 10px 10px;
+}
+
+.card-isi h3 {
+  margin: 0 0 4px;
+  font-size: 1.2rem;
+}
+
+.card-isi span {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 0.85rem;
+  color: #b45309;
+  font-weight: 600;
+}
+
+.card-isi p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #444;
+}
+
+@media (max-width: 900px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
